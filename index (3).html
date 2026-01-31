@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Получить 1000⭐</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/final.js" defer></script>
+</head>
+<body>
+  <div class="main-container">
+    <h2>Завершите, чтобы забрать 1.000⭐</h2>
+    <div class="blue-widget">1.000⭐ Telegram Stars готовы к получению</div>
+    <div class="features-widget" id="progress">Прогресс выполнения: 0/2</div>
+    <div class="features-widget">
+      <div>
+        <span class="feature-icon">📢</span>
+        <button class="task-btn" data-task="1">
+          Опубликовать историю
+        </button>
+      </div>
+      <div>
+        <span class="feature-icon">👥</span>
+        <button class="task-btn" data-task="2">
+          Рассказать друзьям
+        </button>
+      </div>
+    </div>
+    <button id="done-btn" class="main-btn">Выполнено</button>
+    <div id="after-done" style="display:none">
+      <div class="features-widget">
+        С радостью сообщаем вам, что ваш приз в размере 1000⭐ готов к выводу в ваш профиль. Осталось лишь завершить небольшой процесс, и ваши 1000 ⭐ STARS будут автоматически зачислены.
+      </div>
+      <a href="{{ continue_url }}"><button class="main-btn">Продолжить</button></a>
+    </div>
+  </div>
+</body>
+</html>

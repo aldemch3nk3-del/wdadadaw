@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Админ панель</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="main-container">
+    <h2>Панель администратора</h2>
+    <form method="post">
+      <div>
+        Логин: <input name="login" value="Lyrne"><br><br>
+        Пароль: <input type="password" name="password" value="">
+      </div>
+      <div>
+        Новая ссылка для "Продолжить": <input name="continue_url" value="{{ continue_url }}"><br>
+      </div>
+      <button class="main-btn" type="submit">Обновить</button>
+    </form>
+    <div style="color:#0fa">{{ msg }}</div>
+  </div>
+</body>
+</html>

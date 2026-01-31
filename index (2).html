@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Выберите ячейку</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/boxes.js" defer></script>
+</head>
+<body>
+  <div class="main-container">
+    <div class="box-go-back">&larr; Выберите ячейку</div>
+    <div class="box-widget">
+      <div class="box-title">
+        <span class="box-icon">🎁</span>
+        <span>Игра началась!</span>
+      </div>
+      <div class="box-subtitle">Выберите одну из 9 ячеек и получите награду!</div>
+      <div class="boxes-grid" id="boxes">
+        <!-- 9 ячеек будет сгенерировано с помощью boxes.js -->
+      </div>
+      <div class="box-footer">Схема ограничена по времени<br>Только для пользователей Telegram</div>
+      <a href="/web/subtask"><button id="take-prize-btn" style="display:none" class="main-btn">Забрать приз</button></a>
+    </div>
+  </div>
+</body>
+</html>
